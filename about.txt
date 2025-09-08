@@ -1,0 +1,3 @@
+name : likhitha pandruvada
+cource : Bsc-Ai
+Github is a tool that i am using to learn about DevOPs
